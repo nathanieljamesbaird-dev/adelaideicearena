@@ -1,0 +1,161 @@
+html, body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    font-size: 1.5vh;
+}
+
+.nav-timeopen {
+    align-self: center;
+    text-align: right;
+    padding-right: 1vw;
+    color: grey;
+    border-bottom: 1px solid grey;
+}
+
+.nav-timeopen span {
+    color: #5BC6F4;
+    border-left: 2px solid grey;
+    padding-left: 0.5vw;
+    cursor: pointer;
+}
+
+.nav-timeopen span:hover {
+    text-decoration: underline;
+}
+
+.header-op {
+    margin: auto;
+}
+
+.company-logo {
+    text-align: center;
+    padding-top: 2vh;
+}
+
+.company-logo img {
+    height: 20vh;
+}
+
+.headermenu {
+    display: flex;
+    position: relative;
+    z-index: 10;
+    flex-direction: row;
+    gap: 2vw;
+    /* text-align: center; */
+    align-self: center;
+    justify-content: center;margin-top: 3vh;
+    font-size: 2vh;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+a {
+    cursor: pointer;
+}
+
+.headermenu a:hover {
+    text-decoration: overline;
+}
+
+
+.dropdown button {
+    background: transparent;
+    border: none;
+    font-size: 2vh;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+.dropdown a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    line-height: 2;
+}
+
+.dropdown .content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 100px;
+    /* box-shadow: 0px 11px 1em #333; */
+     z-index: 999;
+}
+
+.dropdown:hover .content {
+    display: block;
+}
+
+.dropdown:hover button {
+    text-decoration: overline;
+}
+
+.dropdown a:hover {
+    text-decoration: overline;
+    cursor: pointer;
+}
+
+.mainpage {
+    position: relative;
+    text-align: center;
+    margin-top: 3vh;
+}
+
+.mainpage h1 {
+    font-size: 4vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    position: absolute;
+    top: 30vh;
+    left: 20vw;
+    text-align: left;
+    z-index: 1;
+}
+
+.mainpage h4 {
+    font-size: 2vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    position: absolute;
+    top: 45vh;
+    left: 20vw;
+    text-align: left;
+    z-index: 1;
+}
+
+.mainpage a {
+    font-size: 2vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    position: absolute;
+    top: 55vh;
+    background: #5BC6F4;
+    padding: 12px;
+    border-radius: 2rem;
+    left: 20vw;
+    text-align: left;
+    transition: all 0.3s ease-in-out;
+    z-index: 1;
+}
+
+.mainpage a:hover {
+    transform: scale(1.1);
+    z-index: 1;
+}
+
+
+.mainpage img {
+    width: 100%;
+}
